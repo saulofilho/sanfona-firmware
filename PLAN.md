@@ -12,7 +12,7 @@ pads e faders.
 (240×240) com a sanfona respirando, teclado, baixos, fole, registros e o trio. Também mostra a paleta risográfica e
 as regras de desenho.
 
-Criado em 2026-12-05. Pasta: `projetos-git/sanfona-smk37`. Nada clonado ainda.
+Criado em 2026-12-05. Pasta: `projetos-git/sanfona-firmware` (repositório `saulofilho/sanfona-firmware`). Nada clonado ainda.
 
 ## Referências
 
