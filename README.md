@@ -6,6 +6,8 @@ Firmware para o teclado **M-VAVE SMK-37 Pro** que transforma o teclado numa **sa
 a mão direita, os 16 pads são os baixos e os acordes, e um fader é o fole. Um trio pé-de-serra (zabumba e
 triângulo) acompanha em baião, xote, xaxado e arrasta-pé.
 
+![O mood board da SANFONA: o nome em letras amarelas e o selo de um disco, em vermelho, verde e creme](.github/images/screenshot.webp)
+
 **Estado:** planejamento. Ainda não há firmware para instalar.
 
 - [`PLAN.md`](PLAN.md): o plano, as decisões em aberto e as fases.

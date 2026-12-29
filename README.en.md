@@ -6,6 +6,8 @@ Firmware for the **M-VAVE SMK-37 Pro** keyboard that turns it into a Brazilian *
 keys are the right hand, the 16 pads are the basses and chords, and a fader is the bellows. A pé-de-serra trio
 (zabumba and triangle) plays along in baião, xote, xaxado and arrasta-pé.
 
+![The SANFONA mood board: the name in yellow letters and a record label in red, green and cream](.github/images/screenshot.webp)
+
 **Status:** planning. There is no firmware to install yet.
 
 - [`PLAN.md`](PLAN.md) (Portuguese): the plan, open decisions and phases.
